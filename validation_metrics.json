@@ -1,0 +1,34 @@
+{
+  "day4": {
+    "base31": 0.27880530333589426,
+    "base63": 0.2766119091185837,
+    "small": 0.2865868166623597,
+    "residual": 0.2801552478047785,
+    "xendcg": 0.28952685904100733,
+    "poisson": 0.289791690236702,
+    "baseline": 0.27971441300951755,
+    "small_blend": 0.285989876771935,
+    "residual_blend": 0.2819067194877474,
+    "xendcg_blend": 0.2865150723741215,
+    "poisson_blend": 0.2868349953787546
+  },
+  "iterations": {
+    "base31": 113,
+    "base63": 42,
+    "small": 114,
+    "residual": 110,
+    "xendcg": 158,
+    "poisson": 677
+  },
+  "candidate": "poisson",
+  "weights": {
+    "poisson": 1.0
+  },
+  "day4_delta": 0.010077277227184414,
+  "day4_delta_standard_error": 0.002494621632668754,
+  "day3": {
+    "baseline": 0.2751723218223991,
+    "candidate": 0.2825122917982831
+  },
+  "confirmed": true
+}
